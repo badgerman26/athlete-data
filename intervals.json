@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:15:25.868125",
+  "generated_at": "2026-12-04T19:17:41.634206",
   "schema_version": 1,
   "version": "3.122",
   "script_hash": "5216d761e3d0",
@@ -1879,6 +1879,34 @@
         }
       ],
       "zone_basis": "power"
+    },
+    {
+      "activity_id": "i218338528",
+      "date": "2026-12-04",
+      "start_datetime": "2026-12-04T18:24:06",
+      "type": "VirtualRide",
+      "name": "30m Upper Zone 2 Opener",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1635,
+          "moving_secs": 1635,
+          "start_secs": 0,
+          "end_secs": 1635,
+          "avg_power": 177,
+          "max_power": 300,
+          "avg_hr": 127,
+          "max_hr": 142,
+          "min_hr": 66,
+          "avg_cadence": 72.28379,
+          "zone": 2,
+          "w_bal_start": 21200,
+          "w_bal_end": 21182,
+          "training_load": 20.954077
+        }
+      ],
+      "zone_basis": "power"
     }
   ],
   "fetch_state": {
@@ -2052,12 +2080,11 @@
         "reason": "ok"
       },
       "streams": {
-        "attempts": 4,
+        "attempts": 5,
         "first_seen": "2026-12-01T23:48:18.116488",
-        "last_attempt": "2026-12-04T10:15:25.868125",
-        "status": "pending",
-        "reason": "no_data",
-        "next_retry_at": "2026-12-04T10:20:25.868125"
+        "last_attempt": "2026-12-04T19:17:41.634206",
+        "status": "tombstone",
+        "reason": "retry_expired"
       }
     },
     "i217899042": {
@@ -2071,12 +2098,31 @@
         "reason": "ok"
       },
       "streams": {
-        "attempts": 2,
+        "attempts": 3,
         "first_seen": "2026-12-03T20:14:11.594890",
-        "last_attempt": "2026-12-04T10:15:25.868125",
+        "last_attempt": "2026-12-04T19:17:41.634206",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-04T10:20:25.868125"
+        "next_retry_at": "2026-12-04T19:22:41.634206"
+      }
+    },
+    "i218338528": {
+      "date": "2026-12-04",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-04T19:17:41.634206",
+        "last_attempt": "2026-12-04T19:17:41.634206",
+        "status": "ok",
+        "reason": "ok"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-04T19:17:41.634206",
+        "last_attempt": "2026-12-04T19:17:41.634206",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-04T19:22:41.634206"
       }
     }
   }
