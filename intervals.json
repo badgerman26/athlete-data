@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:04:40.439208",
+  "generated_at": "2026-12-06T23:18:26.148868",
   "schema_version": 1,
   "version": "3.122",
   "script_hash": "5216d761e3d0",
@@ -1876,6 +1876,34 @@
         }
       ],
       "zone_basis": "power"
+    },
+    {
+      "activity_id": "i219212701",
+      "date": "2026-12-06",
+      "start_datetime": "2026-12-06T16:48:29",
+      "type": "VirtualRide",
+      "name": "Long Light (Varied Z2)",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 8739,
+          "moving_secs": 8739,
+          "start_secs": 0,
+          "end_secs": 8739,
+          "avg_power": 156,
+          "max_power": 297,
+          "avg_hr": 118,
+          "max_hr": 152,
+          "min_hr": 57,
+          "avg_cadence": 66.14205,
+          "zone": 2,
+          "w_bal_start": 21200,
+          "w_bal_end": 21199,
+          "training_load": 68.69194
+        }
+      ],
+      "zone_basis": "power"
     }
   ],
   "fetch_state": {
@@ -2050,12 +2078,12 @@
         "reason": "ok"
       },
       "streams": {
-        "attempts": 7,
+        "attempts": 8,
         "first_seen": "2026-12-04T19:17:41.634206",
-        "last_attempt": "2026-12-06T17:04:40.439208",
+        "last_attempt": "2026-12-06T23:18:26.148868",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-06T17:34:40.439208"
+        "next_retry_at": "2026-12-06T23:48:26.148868"
       }
     },
     "i218775680": {
@@ -2069,12 +2097,31 @@
         "reason": "ok"
       },
       "streams": {
-        "attempts": 3,
+        "attempts": 4,
         "first_seen": "2026-12-06T00:41:28.617489",
-        "last_attempt": "2026-12-06T17:04:40.439208",
+        "last_attempt": "2026-12-06T23:18:26.148868",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-06T17:09:40.439208"
+        "next_retry_at": "2026-12-06T23:23:26.148868"
+      }
+    },
+    "i219212701": {
+      "date": "2026-12-06",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-06T23:18:26.148868",
+        "last_attempt": "2026-12-06T23:18:26.148868",
+        "status": "ok",
+        "reason": "ok"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-06T23:18:26.148868",
+        "last_attempt": "2026-12-06T23:18:26.148868",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-06T23:23:26.148868"
       }
     }
   }
