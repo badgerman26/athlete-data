@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:22:26.278760",
+  "generated_at": "2026-12-12T18:40:38.642788",
   "schema_version": 1,
   "version": "3.122",
   "script_hash": "5216d761e3d0",
@@ -863,6 +863,34 @@
         }
       ],
       "zone_basis": "power"
+    },
+    {
+      "activity_id": "i221646190",
+      "date": "2026-12-12",
+      "start_datetime": "2026-12-12T09:55:12",
+      "type": "VirtualRide",
+      "name": "75m Steady Zone 2",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3681,
+          "moving_secs": 3681,
+          "start_secs": 0,
+          "end_secs": 3681,
+          "avg_power": 163,
+          "max_power": 303,
+          "avg_hr": 121,
+          "max_hr": 138,
+          "min_hr": 64,
+          "avg_cadence": 69.94393,
+          "zone": 2,
+          "w_bal_start": 21200,
+          "w_bal_end": 21188,
+          "training_load": 39.93404
+        }
+      ],
+      "zone_basis": "power"
     }
   ],
   "fetch_state": {
@@ -1020,12 +1048,31 @@
         "reason": "ok"
       },
       "streams": {
-        "attempts": 1,
+        "attempts": 2,
         "first_seen": "2026-12-12T03:22:26.278760",
-        "last_attempt": "2026-12-12T03:22:26.278760",
+        "last_attempt": "2026-12-12T18:40:38.642788",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-12T03:27:26.278760"
+        "next_retry_at": "2026-12-12T18:45:38.642788"
+      }
+    },
+    "i221646190": {
+      "date": "2026-12-12",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-12T18:40:38.642788",
+        "last_attempt": "2026-12-12T18:40:38.642788",
+        "status": "ok",
+        "reason": "ok"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-12T18:40:38.642788",
+        "last_attempt": "2026-12-12T18:40:38.642788",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-12T18:45:38.642788"
       }
     }
   }
