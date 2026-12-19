@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:34:05.912535",
+  "generated_at": "2026-12-19T14:38:19.726529",
   "schema_version": 1,
   "version": "3.122",
   "script_hash": "5216d761e3d0",
@@ -1003,6 +1003,34 @@
         }
       ],
       "zone_basis": "power"
+    },
+    {
+      "activity_id": "i224789258",
+      "date": "2026-12-19",
+      "start_datetime": "2026-12-19T09:33:12",
+      "type": "VirtualRide",
+      "name": "60m Steady Zone 2",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2765,
+          "moving_secs": 2765,
+          "start_secs": 0,
+          "end_secs": 2765,
+          "avg_power": 164,
+          "max_power": 294,
+          "avg_hr": 128,
+          "max_hr": 148,
+          "min_hr": 74,
+          "avg_cadence": 65.8986,
+          "zone": 2,
+          "w_bal_start": 21200,
+          "w_bal_end": 21193,
+          "training_load": 32.719482
+        }
+      ],
+      "zone_basis": "power"
     }
   ],
   "fetch_state": {
@@ -1106,12 +1134,11 @@
         "reason": "ok"
       },
       "streams": {
-        "attempts": 13,
+        "attempts": 14,
         "first_seen": "2026-12-16T22:22:39.827901",
-        "last_attempt": "2026-12-19T08:34:05.912535",
-        "status": "pending",
-        "reason": "no_data",
-        "next_retry_at": "2026-12-19T14:34:05.912535"
+        "last_attempt": "2026-12-19T14:38:19.726529",
+        "status": "tombstone",
+        "reason": "retry_expired"
       }
     },
     "i224118595": {
@@ -1125,12 +1152,12 @@
         "reason": "ok"
       },
       "streams": {
-        "attempts": 9,
+        "attempts": 10,
         "first_seen": "2026-12-17T19:57:48.738541",
-        "last_attempt": "2026-12-19T08:34:05.912535",
+        "last_attempt": "2026-12-19T14:38:19.726529",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-19T09:04:05.912535"
+        "next_retry_at": "2026-12-19T15:08:19.726529"
       }
     },
     "i224455702": {
@@ -1144,12 +1171,31 @@
         "reason": "ok"
       },
       "streams": {
-        "attempts": 5,
+        "attempts": 6,
         "first_seen": "2026-12-18T15:30:42.875482",
-        "last_attempt": "2026-12-19T08:34:05.912535",
+        "last_attempt": "2026-12-19T14:38:19.726529",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-19T08:39:05.912535"
+        "next_retry_at": "2026-12-19T14:43:19.726529"
+      }
+    },
+    "i224789258": {
+      "date": "2026-12-19",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-19T14:38:19.726529",
+        "last_attempt": "2026-12-19T14:38:19.726529",
+        "status": "ok",
+        "reason": "ok"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-19T14:38:19.726529",
+        "last_attempt": "2026-12-19T14:38:19.726529",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-19T14:43:19.726529"
       }
     }
   }
