@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-29T04:38:49.638498",
+    "last_updated": "2026-12-29T13:03:51.697105",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.122"
@@ -116,20 +116,20 @@
     "priority": 3,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 20.4,
-        "delta_pct": null
+        "status": "green",
+        "value": 32.0,
+        "baseline_7d": 22.0,
+        "delta_pct": 45.5
       },
       "rhr": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 62.2,
-        "delta_bpm": null
+        "status": "green",
+        "value": 65,
+        "baseline_7d": 62.6,
+        "delta_bpm": 2.4
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
+        "status": "green",
+        "hours": 8.17,
         "quality": null
       },
       "acwr": {
@@ -137,9 +137,9 @@
         "value": 1.19
       },
       "ri": {
-        "status": "unavailable",
-        "value": null,
-        "value_yesterday": 0.94
+        "status": "green",
+        "value": 1.4,
+        "value_yesterday": 0.88
       },
       "tsb": {
         "status": "green",
@@ -147,10 +147,10 @@
       }
     },
     "signal_summary": {
-      "green": 2,
+      "green": 6,
       "amber": 0,
       "red": 0,
-      "unavailable": 4
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Base",
@@ -160,7 +160,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 2 green, 0 amber (threshold 2), 0 red. Note: 4 signals unavailable \u2014 limited data.",
+    "reason": "P3 green light. 6 green, 0 amber (threshold 2), 0 red.",
     "alarm_refs": []
   },
   "history": {
@@ -263,11 +263,11 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 56,
-      "hrv": null,
+      "resting_hr": 65,
+      "hrv": 32.0,
       "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
+      "sleep_hours": 8.17,
+      "sleep_formatted": "8h10m",
       "sleep_score": null,
       "fatigue": null,
       "soreness": null,
@@ -276,16 +276,16 @@
       "motivation": null,
       "injury": null,
       "hydration": null,
-      "spO2": 98.0,
+      "spO2": 97.0,
       "blood_glucose": null,
       "systolic": null,
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": null,
+      "respiration": 12.6,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 6512,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -310,14 +310,14 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "recovery_index_yesterday": 0.94,
-    "hrv_baseline_7d": 20.4,
-    "rhr_baseline_7d": 62.2,
-    "hrv_baseline_28d": 29.0,
-    "rhr_baseline_28d": 58.9,
-    "latest_hrv": null,
-    "latest_rhr": null,
+    "recovery_index": 1.4,
+    "recovery_index_yesterday": 0.88,
+    "hrv_baseline_7d": 22.0,
+    "rhr_baseline_7d": 62.6,
+    "hrv_baseline_28d": 29.1,
+    "rhr_baseline_28d": 59.1,
+    "latest_hrv": 32.0,
+    "latest_rhr": 65,
     "acwr": 1.19,
     "acwr_interpretation": "optimal",
     "monotony": 1.75,
@@ -329,7 +329,7 @@
     "multi_sport_detected": true,
     "strain": 569.0,
     "stress_tolerance": 3.3,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 2.3,
     "tss_7d_total": 325.0,
     "tss_28d_total": 1096.0,
     "zone_distribution_7d": {
@@ -680,10 +680,10 @@
     "p_max": 927,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-29T04:38:49.637231",
+    "calculation_timestamp": "2026-12-29T13:03:51.696164",
     "data_quality": {
-      "hrv_data_points": 6,
-      "rhr_data_points": 6,
+      "hrv_data_points": 7,
+      "rhr_data_points": 7,
       "activities_7d": 23,
       "activities_28d": 85,
       "planned_workouts_7d": 1,
@@ -7168,7 +7168,7 @@
       "respiration": 13.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 38700,
+      "steps": 38911,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -7184,11 +7184,11 @@
       "display": {
         "weight": null
       },
-      "resting_hr": null,
-      "hrv_rmssd": null,
+      "resting_hr": 65,
+      "hrv_rmssd": 32.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
+      "sleep_hours": 8.17,
+      "sleep_formatted": "8h10m",
       "sleep_quality": null,
       "sleep_score": null,
       "mental_energy": null,
@@ -7201,16 +7201,16 @@
       "motivation": null,
       "injury": null,
       "hydration": null,
-      "spO2": 98.0,
+      "spO2": 97.0,
       "blood_glucose": null,
       "systolic": null,
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": null,
+      "respiration": 12.6,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 6512,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -7223,17 +7223,17 @@
   ],
   "planned_workouts": [
     {
-      "id": 125985243,
+      "id": 175246464,
       "date": "2026-12-29",
-      "name": "Threshold Light by LeCoach App",
+      "name": "60m Controlled Tempo (Modified)",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 58,
-      "duration_hours": 0.83,
-      "duration_formatted": "50m",
-      "workout_summary": "5m @152W | 2\u00d710m @265W / 10m rec | 5m @145W",
+      "planned_tss": 49,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": "10m @152W | 2\u00d710m @212W / 5m rec | 15m @172W | 5m @145W",
       "has_terrain": false,
-      "description": "-5m ramp 50-65% FTP\n\n2x\n-10m 100% FTP\n-10m 65% FTP\n\n-5m 55% FTP"
+      "description": "Warmup\n- 10m ramp 50%-65%\n\nMain Set\n2x\n- 10m 80%\n- 5m 65%\n\nEndurance\n- 15m 65%\n\nCooldown\n- 5m 55%"
     },
     {
       "id": 125985244,
@@ -7652,8 +7652,8 @@
     "total_training_formatted": "26h18m",
     "total_tss": 325,
     "activities_count": 23,
-    "avg_hrv": 20.4,
-    "avg_resting_hr": 62.2
+    "avg_hrv": 22.0,
+    "avg_resting_hr": 62.6
   },
   "race_calendar": {
     "next_race": null,
