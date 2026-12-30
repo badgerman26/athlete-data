@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-30T01:44:14.984558",
+    "last_updated": "2026-12-30T08:41:11.289633",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.122"
@@ -106,20 +106,20 @@
     "priority": 3,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 21.9,
-        "delta_pct": null
+        "status": "green",
+        "value": 28.4,
+        "baseline_7d": 22.9,
+        "delta_pct": 23.8
       },
       "rhr": {
-        "status": "unavailable",
-        "value": null,
-        "baseline_7d": 62.8,
-        "delta_bpm": null
+        "status": "green",
+        "value": 62,
+        "baseline_7d": 62.7,
+        "delta_bpm": -0.7
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
+        "status": "amber",
+        "hours": 5.77,
         "quality": null
       },
       "acwr": {
@@ -127,9 +127,9 @@
         "value": 1.12
       },
       "ri": {
-        "status": "unavailable",
-        "value": null,
-        "value_yesterday": 1.41
+        "status": "green",
+        "value": 1.25,
+        "value_yesterday": 1.35
       },
       "tsb": {
         "status": "green",
@@ -137,10 +137,10 @@
       }
     },
     "signal_summary": {
-      "green": 2,
-      "amber": 0,
+      "green": 5,
+      "amber": 1,
       "red": 0,
-      "unavailable": 4
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Base",
@@ -150,7 +150,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 2 green, 0 amber (threshold 2), 0 red. Note: 4 signals unavailable \u2014 limited data.",
+    "reason": "P3 green light. 5 green, 1 amber (threshold 2), 0 red.",
     "alarm_refs": []
   },
   "history": {
@@ -253,11 +253,11 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 65,
-      "hrv": null,
+      "resting_hr": 62,
+      "hrv": 28.35,
       "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
+      "sleep_hours": 5.77,
+      "sleep_formatted": "5h46m",
       "sleep_score": null,
       "fatigue": null,
       "soreness": null,
@@ -266,16 +266,16 @@
       "motivation": null,
       "injury": null,
       "hydration": null,
-      "spO2": null,
+      "spO2": 96.0,
       "blood_glucose": null,
       "systolic": null,
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": null,
+      "respiration": 13.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 460,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -300,14 +300,14 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "recovery_index_yesterday": 1.41,
-    "hrv_baseline_7d": 21.9,
-    "rhr_baseline_7d": 62.8,
+    "recovery_index": 1.25,
+    "recovery_index_yesterday": 1.35,
+    "hrv_baseline_7d": 22.9,
+    "rhr_baseline_7d": 62.7,
     "hrv_baseline_28d": 28.7,
-    "rhr_baseline_28d": 59.1,
-    "latest_hrv": null,
-    "latest_rhr": null,
+    "rhr_baseline_28d": 59.2,
+    "latest_hrv": 28.35,
+    "latest_rhr": 62,
     "acwr": 1.12,
     "acwr_interpretation": "optimal",
     "monotony": 1.68,
@@ -319,7 +319,7 @@
     "multi_sport_detected": true,
     "strain": 529.0,
     "stress_tolerance": 3.1,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 2.5,
     "tss_7d_total": 315.0,
     "tss_28d_total": 1127.0,
     "zone_distribution_7d": {
@@ -620,7 +620,7 @@
     },
     "phase_detection": {
       "phase": "Base",
-      "confidence": "high",
+      "confidence": "medium",
       "reason_codes": [],
       "basis": {
         "stream_1": {
@@ -631,9 +631,9 @@
         },
         "stream_2": {
           "planned_tss_delta": null,
-          "hard_sessions_planned": 1,
+          "hard_sessions_planned": 2,
           "current_week_hard_days_completed": 0,
-          "current_week_hard_days_total": 1,
+          "current_week_hard_days_total": 2,
           "race_proximity": null,
           "next_week_load": null,
           "plan_coverage_current_week": 0.21,
@@ -670,10 +670,10 @@
     "p_max": 927,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-30T01:44:14.983304",
+    "calculation_timestamp": "2026-12-30T08:41:11.288681",
     "data_quality": {
-      "hrv_data_points": 6,
-      "rhr_data_points": 6,
+      "hrv_data_points": 7,
+      "rhr_data_points": 7,
       "activities_7d": 18,
       "activities_28d": 85,
       "planned_workouts_7d": 1,
@@ -7169,7 +7169,7 @@
       "respiration": 12.6,
       "body_fat_pct": 19.804272,
       "abdomen_cm": null,
-      "steps": 31126,
+      "steps": 32000,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -7185,11 +7185,11 @@
       "display": {
         "weight": null
       },
-      "resting_hr": null,
-      "hrv_rmssd": null,
+      "resting_hr": 62,
+      "hrv_rmssd": 28.35,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
+      "sleep_hours": 5.77,
+      "sleep_formatted": "5h46m",
       "sleep_quality": null,
       "sleep_score": null,
       "mental_energy": null,
@@ -7202,16 +7202,16 @@
       "motivation": null,
       "injury": null,
       "hydration": null,
-      "spO2": null,
+      "spO2": 96.0,
       "blood_glucose": null,
       "systolic": null,
       "diastolic": null,
       "baevsky_si": null,
       "lactate": null,
-      "respiration": null,
+      "respiration": 13.0,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 460,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -7224,17 +7224,17 @@
   ],
   "planned_workouts": [
     {
-      "id": 125985244,
+      "id": 175734980,
       "date": "2026-12-30",
-      "name": "Recovery Spin by LeCoach App",
+      "name": "60m Controlled Tempo (Modified)",
       "type": "WORKOUT",
       "sport_type": "Ride",
-      "planned_tss": 20,
-      "duration_hours": 0.75,
-      "duration_formatted": "45m",
-      "workout_summary": null,
+      "planned_tss": 49,
+      "duration_hours": 1.0,
+      "duration_formatted": "1h",
+      "workout_summary": "10m @152W | 2\u00d710m @212W / 5m rec | 15m @172W | 5m @145W",
       "has_terrain": false,
-      "description": "-5m ramp 50-55% FTP\n-35m 52% FTP\n-5m 55% FTP"
+      "description": "Warmup\n- 10m ramp 50%-65%\n\nMain Set\n2x\n- 10m 80%\n- 5m 65%\n\nEndurance\n- 15m 65%\n\nCooldown\n- 5m 55%"
     },
     {
       "id": 125985245,
@@ -7641,19 +7641,19 @@
   ],
   "workout_summary_stats": {
     "attempted": 34,
-    "success": 28,
-    "patternA": 28,
+    "success": 29,
+    "patternA": 29,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 6
+    "bail_no_match": 5
   },
   "weekly_summary": {
     "total_training_hours": 26.64,
     "total_training_formatted": "26h38m",
     "total_tss": 315,
     "activities_count": 18,
-    "avg_hrv": 21.9,
-    "avg_resting_hr": 62.8
+    "avg_hrv": 22.9,
+    "avg_resting_hr": 62.7
   },
   "race_calendar": {
     "next_race": null,
