@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:41:11.284724",
+  "generated_at": "2026-12-30T16:31:25.562793",
   "schema_version": 1,
   "version": "3.122",
   "script_hash": "5216d761e3d0",
@@ -1453,6 +1453,107 @@
         }
       ],
       "zone_basis": "hr"
+    },
+    {
+      "activity_id": "i229822450",
+      "date": "2026-12-30",
+      "start_datetime": "2026-12-30T09:05:24",
+      "type": "VirtualRide",
+      "name": "60m Controlled Tempo (Modified)",
+      "interval_summary": [
+        "1x 3m57s 205w",
+        "1x 3m19s 211w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 563,
+          "moving_secs": 563,
+          "start_secs": 0,
+          "end_secs": 563,
+          "avg_power": 149,
+          "max_power": 224,
+          "avg_hr": 126,
+          "max_hr": 136,
+          "min_hr": 104,
+          "avg_cadence": 74.56128,
+          "zone": 2,
+          "w_bal_start": 21200,
+          "w_bal_end": 21200,
+          "training_load": 4.9440937
+        },
+        {
+          "type": "WORK",
+          "label": "237s@205w69rpm",
+          "duration_secs": 237,
+          "moving_secs": 237,
+          "start_secs": 563,
+          "end_secs": 800,
+          "avg_power": 205,
+          "max_power": 247,
+          "avg_hr": 144,
+          "max_hr": 151,
+          "min_hr": 132,
+          "avg_cadence": 69.455696,
+          "zone": 3,
+          "w_bal_start": 21200,
+          "w_bal_end": 21200,
+          "training_load": 3.9013457
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1121,
+          "moving_secs": 1121,
+          "start_secs": 800,
+          "end_secs": 1921,
+          "avg_power": 178,
+          "max_power": 360,
+          "avg_hr": 138,
+          "max_hr": 150,
+          "min_hr": 101,
+          "avg_cadence": 59.14149,
+          "zone": 2,
+          "w_bal_start": 21200,
+          "w_bal_end": 20648,
+          "training_load": 13.015808
+        },
+        {
+          "type": "WORK",
+          "label": "199s@211w69rpm",
+          "duration_secs": 199,
+          "moving_secs": 199,
+          "start_secs": 1921,
+          "end_secs": 2120,
+          "avg_power": 211,
+          "max_power": 277,
+          "avg_hr": 146,
+          "max_hr": 151,
+          "min_hr": 132,
+          "avg_cadence": 68.879395,
+          "zone": 3,
+          "w_bal_start": 20649,
+          "w_bal_end": 20859,
+          "training_load": 3.638612
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2073,
+          "moving_secs": 2073,
+          "start_secs": 2120,
+          "end_secs": 4193,
+          "avg_power": 161,
+          "max_power": 350,
+          "avg_hr": 126,
+          "max_hr": 147,
+          "min_hr": 100,
+          "avg_cadence": 63.35981,
+          "zone": 2,
+          "w_bal_start": 20860,
+          "w_bal_end": 21199,
+          "training_load": 18.923174
+        }
+      ],
+      "zone_basis": "power"
     }
   ],
   "fetch_state": {
@@ -1577,6 +1678,25 @@
         "last_attempt": "2026-12-23T12:55:35.174019",
         "status": "tombstone",
         "reason": "retry_expired"
+      }
+    },
+    "i229822450": {
+      "date": "2026-12-30",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-30T16:31:25.562793",
+        "last_attempt": "2026-12-30T16:31:25.562793",
+        "status": "ok",
+        "reason": "ok"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-30T16:31:25.562793",
+        "last_attempt": "2026-12-30T16:31:25.562793",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-30T16:36:25.562793"
       }
     }
   }
