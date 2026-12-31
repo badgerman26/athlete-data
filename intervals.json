@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:01:10.002858",
+  "generated_at": "2026-12-31T17:51:52.626448",
   "schema_version": 1,
   "version": "3.122",
   "script_hash": "5216d761e3d0",
@@ -1526,6 +1526,34 @@
         }
       ],
       "zone_basis": "power"
+    },
+    {
+      "activity_id": "i230415448",
+      "date": "2026-12-31",
+      "start_datetime": "2026-12-31T12:24:39",
+      "type": "VirtualRide",
+      "name": "45m Easy Recovery Spin (Modified)",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 3231,
+          "moving_secs": 3231,
+          "start_secs": 0,
+          "end_secs": 3231,
+          "avg_power": 150,
+          "max_power": 308,
+          "avg_hr": 118,
+          "max_hr": 138,
+          "min_hr": 82,
+          "avg_cadence": 62.7804,
+          "zone": 2,
+          "w_bal_start": 21200,
+          "w_bal_end": 21198,
+          "training_load": 26.373777
+        }
+      ],
+      "zone_basis": "power"
     }
   ],
   "fetch_state": {
@@ -1646,12 +1674,31 @@
         "reason": "ok"
       },
       "streams": {
-        "attempts": 4,
+        "attempts": 5,
         "first_seen": "2026-12-30T16:31:25.562793",
-        "last_attempt": "2026-12-31T10:01:10.002858",
+        "last_attempt": "2026-12-31T17:51:52.626448",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-31T10:06:10.002858"
+        "next_retry_at": "2026-12-31T17:56:52.626448"
+      }
+    },
+    "i230415448": {
+      "date": "2026-12-31",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-31T17:51:52.626448",
+        "last_attempt": "2026-12-31T17:51:52.626448",
+        "status": "ok",
+        "reason": "ok"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-31T17:51:52.626448",
+        "last_attempt": "2026-12-31T17:51:52.626448",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-31T17:56:52.626448"
       }
     }
   }
